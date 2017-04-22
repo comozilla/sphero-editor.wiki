@@ -1,0 +1,1 @@
+![](https://docs.google.com/drawings/d/1EU3nMJ1SCMJltbKkDTQVNR3zd2tplcrKZ3nq4EqsTWk/pub?w=960&h=720)
